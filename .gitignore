@@ -57,3 +57,6 @@ _build/
 
 
 output/
+
+# Claude Code agent worktrees and internal state
+.claude/
